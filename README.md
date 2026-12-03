@@ -45,4 +45,8 @@
 <img data-importer="image" align="left" height="205" src="https://i.pinimg.com/736x/bc/2c/16/bc2c163a5733f95b0e950682e8ecc395.jpg"  />
 
 ###
-<picture data-importer="pacman">...</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/laurabeatriz271206-source/laurabeatriz271206-source/pacman-output/galaga-contribution-graph-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/laurabeatriz271206-source/laurabeatriz271206-source/pacman-output/galaga-contribution-graph.svg">
+  <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/laurabeatriz271206-source/laurabeatriz271206-source/pacman-output/galaga-contribution-graph.svg">
+</picture>
