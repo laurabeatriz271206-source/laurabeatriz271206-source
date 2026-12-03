@@ -46,4 +46,8 @@
 
 ###
 <picture>
+<div data-importer="image" align="center">
+  <img data-importer="image" height="200" src="https://i.pinimg.com/originals/4f/02/c1/4f02c1700a68f29819b23d107f21b3ab.gif"  />
+</div>
 
+###
