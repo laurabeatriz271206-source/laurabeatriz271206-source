@@ -45,3 +45,4 @@
 <img data-importer="image" align="left" height="205" src="https://i.pinimg.com/736x/bc/2c/16/bc2c163a5733f95b0e950682e8ecc395.jpg"  />
 
 ###
+<picture data-importer="pacman">...</picture>
