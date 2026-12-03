@@ -6,11 +6,10 @@
 
 ###
 
-<h2 data-importer="text" align="left">About me ⋆˚𝜗𝜚˚⋆ ✮ ⋆ ˚｡𖦹 ⋆｡°✩</h2>
+
 
 ###
-<div data-importer="image" align="left">
-  <img data-importer="image" height="200" src="https://i.pinimg.com/originals/03/7d/b3/037db363bd08e729026524fc7d3b75ac.gif"  />
+
 </div>
 
 ###
