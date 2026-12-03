@@ -9,7 +9,11 @@
 <h2 data-importer="text" align="left">About me ⋆˚𝜗𝜚˚⋆ ✮ ⋆ ˚｡𖦹 ⋆｡°✩</h2>
 
 ###
+<div data-importer="image" align="left">
+  <img data-importer="image" height="200" src="https://i.pinimg.com/originals/03/7d/b3/037db363bd08e729026524fc7d3b75ac.gif"  />
+</div>
 
+###
 <p data-importer="text" align="left">ᰔ ִ ׄ☆ ᨰꫀᥣᥴ᥆ꩇꫀ ! ִ ࣪ ˖ ࣪<br><br>૮ ․ ․ ྀིა ✨ Creating bugs & soft pastel web interfaces since 2025 🍓 ̟<br>🧸ྀི 📚 Learning Pharmacy (Técnico em Farmácia), skincare formulation, HTML/CSS/JS, Python & Lua ୭ ᵎᵎ<br>──★ 🎯 Goals: Growing in Pharmacy, building creative web & skincare/cosmetic projects, and leveling up my English 𝜗𝜚˚⋆<br>🧁⊹₊˚‧ 🎲 Fun fact: Mixing science, skincare/cosmetics & soft aesthetic web projects (like Clean Skin / Beatyfarm) ୨ᰔ୧</p>
 
 ###
@@ -42,12 +46,20 @@
 
 ###
 
-<img data-importer="image" align="left" height="205" src="https://i.pinimg.com/736x/bc/2c/16/bc2c163a5733f95b0e950682e8ecc395.jpg"  />
+
+</div>
+
+###
 
 ###
 <picture>
 <div data-importer="image" align="center">
   <img data-importer="image" height="200" src="https://i.pinimg.com/originals/4f/02/c1/4f02c1700a68f29819b23d107f21b3ab.gif"  />
+</div>
+
+###
+<div data-importer="image" align="center">
+  <img data-importer="image" height="200" src="https://i.pinimg.com/originals/03/7d/b3/037db363bd08e729026524fc7d3b75ac.gif"  />
 </div>
 
 ###
