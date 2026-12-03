@@ -1,0 +1,23 @@
+name: Generate Pacman Contribution Graph
+
+on:
+  schedule:
+    - cron: "0 */12 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Generate pacman contribution graph
+        uses: Platane/snk@v3
+        with:
+          github_user_name: laurabeatriz271206-source
+          outputs: |
+            pacman-output/galaga-contribution-graph.svg?game=galaga
+            pacman-output/galaga-contribution-graph-dark.svg?game=galaga
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
